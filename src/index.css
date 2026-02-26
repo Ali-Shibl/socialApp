@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin './hero.js';
+@source '../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+
+body{
+    background-color: rgb(242, 242, 242);
+}
+
+
+.row{
+
+    @apply flex flex-wrap items-center justify-center;
+
+}
+
+.col-3{
+    @apply w-full md:w-1/2 lg:w-1/3 p-4;
+}
+
+.active {
+  @apply text-cyan-950 font-bold  rounded-lg shadow-lg bg-gray-200;
+  @apply transition-colors duration-300 ease-in-out;
+}
